@@ -1,0 +1,1001 @@
+user_id,category,product_price,time_on_product,time_on_cart,time_on_shipping,time_on_payment,page_depth,revisit_count,dropped_at_shipping,dropped_at_payment,purchased,session_date
+U0000,Home & Kitchen,87.42,135,66,96,75,2,3,False,True,False,2024-06-06
+U0001,Electronics,58.22,161,50,56,31,1,2,False,False,True,2024-02-28
+U0002,Beauty,91.97,169,56,53,82,5,2,False,False,True,2024-05-14
+U0003,Beauty,50.69,155,54,34,87,5,2,False,True,False,2024-03-21
+U0004,Fashion,66.58,129,81,119,77,7,1,False,False,True,2024-02-13
+U0005,Electronics,189.11,188,77,64,36,5,1,True,False,False,2024-05-03
+U0006,Home & Kitchen,69.68,146,49,48,55,7,2,False,False,True,2024-03-21
+U0007,Electronics,148.04,199,86,95,68,4,1,False,False,True,2024-02-02
+U0008,Home & Kitchen,31.44,135,36,70,80,1,2,False,False,True,2024-04-10
+U0009,Fashion,194.91,198,74,70,47,7,1,True,False,False,2024-02-11
+U0010,Fashion,99.08,186,57,155,44,7,4,False,True,False,2024-05-22
+U0011,Fashion,156.0,147,49,112,64,6,2,False,False,True,2024-05-07
+U0012,Beauty,165.34,167,73,83,54,4,4,True,False,False,2024-01-03
+U0013,Home & Kitchen,21.25,73,66,40,55,7,2,False,False,True,2024-04-27
+U0014,Electronics,59.38,96,85,49,59,7,1,False,False,True,2024-05-10
+U0015,Electronics,74.16,182,109,45,64,4,1,False,True,False,2024-06-08
+U0016,Beauty,119.52,149,63,56,49,2,2,False,False,True,2024-05-23
+U0017,Sports,170.35,140,48,92,52,3,2,False,True,False,2024-05-27
+U0018,Sports,136.13,201,41,105,57,4,0,True,False,False,2024-06-26
+U0019,Beauty,186.44,165,71,116,67,2,0,False,False,True,2024-02-17
+U0020,Electronics,193.78,220,63,74,47,4,0,False,False,True,2024-05-31
+U0021,Sports,173.17,214,95,104,57,6,1,False,False,True,2024-02-23
+U0022,Sports,100.72,179,52,78,43,1,3,False,False,True,2024-04-24
+U0023,Home & Kitchen,134.54,201,30,89,66,5,0,False,False,True,2024-01-28
+U0024,Electronics,140.41,165,70,159,59,4,3,False,True,False,2024-06-06
+U0025,Electronics,191.71,171,74,101,58,7,4,False,False,True,2024-06-08
+U0026,Beauty,173.2,142,49,107,61,2,1,False,False,True,2024-05-06
+U0027,Beauty,113.3,194,71,117,75,5,1,True,False,False,2024-01-26
+U0028,Beauty,165.82,200,137,104,77,4,2,False,False,True,2024-05-22
+U0029,Sports,87.6,186,42,89,51,2,1,False,False,True,2024-03-26
+U0030,Electronics,65.05,100,68,36,71,7,3,False,False,True,2024-01-06
+U0031,Beauty,29.3,275,96,84,72,4,1,False,False,True,2024-06-06
+U0032,Sports,27.39,127,20,28,72,6,0,False,False,True,2024-05-19
+U0033,Electronics,93.61,166,53,97,35,5,0,False,False,True,2024-01-16
+U0034,Home & Kitchen,113.01,148,98,60,63,5,3,True,False,False,2024-03-09
+U0035,Electronics,36.95,207,71,37,28,2,1,False,False,True,2024-03-09
+U0036,Home & Kitchen,179.6,180,75,138,66,2,0,False,False,True,2024-05-07
+U0037,Beauty,134.55,204,80,64,63,4,2,False,False,True,2024-03-05
+U0038,Fashion,193.01,160,64,112,53,2,2,True,False,False,2024-04-14
+U0039,Electronics,109.29,138,86,101,58,3,0,False,False,True,2024-04-08
+U0040,Home & Kitchen,94.27,231,48,103,56,5,0,False,False,True,2024-04-08
+U0041,Sports,38.56,180,78,36,74,1,3,False,False,True,2024-05-19
+U0042,Sports,192.54,163,79,92,64,5,4,False,False,True,2024-04-08
+U0043,Electronics,128.44,122,65,135,66,2,3,False,False,True,2024-05-24
+U0044,Sports,38.2,189,49,38,63,3,4,False,True,False,2024-03-05
+U0045,Sports,178.46,191,56,46,76,4,2,False,False,True,2024-03-30
+U0046,Fashion,79.45,116,51,86,31,5,0,False,False,True,2024-06-15
+U0047,Electronics,154.29,199,61,53,47,6,1,False,False,True,2024-02-13
+U0048,Beauty,196.02,104,71,85,64,7,0,False,True,False,2024-02-18
+U0049,Fashion,145.23,266,44,111,62,4,1,True,False,False,2024-01-16
+U0050,Beauty,180.25,267,43,69,51,2,3,False,False,True,2024-04-10
+U0051,Electronics,195.39,103,67,104,74,6,2,True,False,False,2024-05-13
+U0052,Beauty,190.96,209,89,107,58,7,0,False,True,False,2024-04-27
+U0053,Electronics,165.9,111,87,87,78,1,4,True,False,False,2024-02-24
+U0054,Sports,175.65,180,60,78,69,3,4,False,True,False,2024-01-04
+U0055,Sports,61.16,222,90,29,55,2,2,False,False,True,2024-05-02
+U0056,Beauty,75.4,157,110,84,54,3,2,False,False,True,2024-04-12
+U0057,Beauty,44.55,110,88,72,57,6,0,False,False,True,2024-03-19
+U0058,Beauty,91.38,219,66,89,71,5,1,True,False,False,2024-01-06
+U0059,Beauty,108.67,224,31,86,58,7,2,True,False,False,2024-04-27
+U0060,Sports,145.58,202,41,114,56,5,1,False,False,True,2024-02-20
+U0061,Sports,27.36,158,44,47,44,2,0,False,False,True,2024-03-18
+U0062,Sports,79.42,154,54,99,57,3,4,False,False,True,2024-03-21
+U0063,Electronics,69.84,204,75,36,51,6,1,False,False,True,2024-01-28
+U0064,Home & Kitchen,86.4,245,55,104,64,5,1,False,False,True,2024-02-07
+U0065,Sports,115.87,147,41,85,59,7,1,True,False,False,2024-05-05
+U0066,Electronics,41.56,188,78,76,69,7,3,False,False,True,2024-04-20
+U0067,Beauty,152.63,263,87,39,76,4,1,True,False,False,2024-03-04
+U0068,Sports,122.74,124,71,73,52,6,0,True,False,False,2024-05-10
+U0069,Home & Kitchen,114.41,190,58,84,46,6,0,False,False,True,2024-04-03
+U0070,Fashion,50.76,201,64,101,84,4,4,False,False,True,2024-03-10
+U0071,Electronics,194.24,143,72,95,85,6,4,False,False,True,2024-05-05
+U0072,Electronics,47.79,291,27,46,53,7,1,False,True,False,2024-06-20
+U0073,Beauty,56.31,156,65,48,44,3,0,False,False,True,2024-03-09
+U0074,Home & Kitchen,169.51,186,61,102,83,1,4,False,True,False,2024-01-14
+U0075,Fashion,163.92,162,69,106,40,2,0,False,False,True,2024-05-25
+U0076,Fashion,166.99,98,39,43,54,1,0,False,False,True,2024-02-22
+U0077,Beauty,183.16,144,65,94,68,4,4,True,False,False,2024-02-02
+U0078,Sports,116.02,187,64,78,47,7,0,True,False,False,2024-03-26
+U0079,Home & Kitchen,148.53,245,59,92,45,5,3,True,False,False,2024-01-15
+U0080,Electronics,163.51,162,48,114,74,4,1,False,False,True,2024-02-12
+U0081,Fashion,127.83,132,46,48,50,6,1,False,False,True,2024-04-20
+U0082,Beauty,150.7,144,64,74,79,3,4,True,False,False,2024-02-09
+U0083,Beauty,171.28,154,50,100,54,6,2,True,False,False,2024-06-16
+U0084,Fashion,129.42,235,46,105,50,4,0,False,True,False,2024-03-30
+U0085,Sports,185.57,128,34,81,85,4,2,True,False,False,2024-06-27
+U0086,Beauty,64.68,132,65,32,73,2,4,False,False,True,2024-02-18
+U0087,Beauty,52.05,148,56,50,62,5,2,False,False,True,2024-05-02
+U0088,Home & Kitchen,163.96,162,17,54,81,1,2,False,False,True,2024-06-23
+U0089,Electronics,114.98,118,115,129,59,5,2,True,False,False,2024-02-01
+U0090,Beauty,69.01,182,79,80,27,7,2,False,False,True,2024-03-12
+U0091,Beauty,38.74,159,69,19,70,6,2,False,True,False,2024-05-23
+U0092,Electronics,91.49,136,72,104,55,7,0,True,False,False,2024-05-30
+U0093,Sports,172.66,234,79,95,71,7,1,True,False,False,2024-04-28
+U0094,Fashion,68.25,128,95,-2,85,4,1,False,False,True,2024-03-26
+U0095,Electronics,160.36,186,40,89,65,2,2,True,False,False,2024-01-14
+U0096,Beauty,153.5,148,92,105,41,2,1,True,False,False,2024-01-29
+U0097,Sports,50.9,114,71,100,70,7,4,False,False,True,2024-04-15
+U0098,Sports,45.2,144,41,27,72,5,1,False,False,True,2024-06-21
+U0099,Home & Kitchen,170.86,236,50,43,45,5,3,False,False,True,2024-04-24
+U0100,Home & Kitchen,64.16,119,44,83,46,3,1,False,False,True,2024-02-24
+U0101,Sports,139.46,183,63,105,37,6,2,True,False,False,2024-04-18
+U0102,Fashion,47.84,160,105,18,40,5,2,False,False,True,2024-04-13
+U0103,Fashion,98.27,208,48,105,74,2,3,True,False,False,2024-01-19
+U0104,Fashion,76.63,206,80,28,60,3,4,False,False,True,2024-03-21
+U0105,Electronics,138.58,213,69,88,35,2,0,True,False,False,2024-04-18
+U0106,Beauty,140.59,184,49,41,55,7,0,True,False,False,2024-04-24
+U0107,Beauty,186.39,225,58,78,73,7,2,False,True,False,2024-04-17
+U0108,Electronics,41.7,188,50,81,46,7,0,False,True,False,2024-01-04
+U0109,Beauty,162.33,221,30,96,73,7,2,True,False,False,2024-06-18
+U0110,Fashion,198.26,205,56,89,51,1,1,False,False,True,2024-06-06
+U0111,Fashion,95.2,243,49,79,55,6,1,True,False,False,2024-03-08
+U0112,Home & Kitchen,148.8,116,72,83,46,3,1,True,False,False,2024-02-06
+U0113,Sports,161.54,173,43,147,50,4,3,True,False,False,2024-02-28
+U0114,Beauty,92.28,160,71,86,52,2,2,True,False,False,2024-04-29
+U0115,Beauty,83.02,236,48,69,67,5,0,False,False,True,2024-03-13
+U0116,Beauty,181.09,174,82,52,49,2,3,False,True,False,2024-06-18
+U0117,Beauty,165.71,206,100,85,48,3,4,True,False,False,2024-06-24
+U0118,Electronics,109.26,159,64,89,77,2,2,False,False,True,2024-02-25
+U0119,Sports,139.18,224,62,93,85,3,2,False,False,True,2024-02-17
+U0120,Fashion,147.51,200,77,115,82,3,4,False,False,True,2024-02-27
+U0121,Home & Kitchen,103.78,158,72,129,65,2,4,True,False,False,2024-02-15
+U0122,Beauty,78.76,140,63,44,62,7,1,False,False,True,2024-03-03
+U0123,Beauty,90.59,202,45,76,67,1,3,False,False,True,2024-05-29
+U0124,Beauty,147.54,152,59,140,48,5,2,False,False,True,2024-02-02
+U0125,Sports,78.25,242,58,36,88,5,3,False,False,True,2024-04-08
+U0126,Electronics,101.25,197,49,64,70,6,3,True,False,False,2024-01-22
+U0127,Beauty,43.64,106,48,79,46,3,0,False,False,True,2024-01-25
+U0128,Fashion,148.69,133,111,59,62,5,4,True,False,False,2024-01-08
+U0129,Beauty,158.77,198,72,66,64,4,1,True,False,False,2024-05-10
+U0130,Sports,53.38,245,90,59,36,4,4,False,False,True,2024-04-26
+U0131,Beauty,126.25,191,59,87,42,7,2,False,False,True,2024-02-14
+U0132,Sports,156.27,217,76,81,60,1,1,False,False,True,2024-06-16
+U0133,Home & Kitchen,21.76,188,19,43,49,4,1,False,True,False,2024-05-29
+U0134,Sports,77.98,216,71,52,55,5,2,False,False,True,2024-05-02
+U0135,Sports,25.69,252,67,59,70,6,2,False,False,True,2024-05-06
+U0136,Beauty,34.42,184,79,45,79,1,3,False,False,True,2024-04-15
+U0137,Sports,98.95,206,91,82,92,6,3,False,False,True,2024-06-21
+U0138,Sports,52.78,204,82,124,58,6,4,False,False,True,2024-04-05
+U0139,Fashion,117.65,146,59,55,52,7,0,True,False,False,2024-05-14
+U0140,Fashion,103.27,195,72,77,83,4,3,True,False,False,2024-05-31
+U0141,Sports,117.79,283,68,87,54,4,1,False,False,True,2024-04-24
+U0142,Sports,71.09,128,29,81,58,2,3,False,False,True,2024-03-27
+U0143,Electronics,133.86,189,13,72,57,6,3,True,False,False,2024-05-04
+U0144,Fashion,100.15,90,64,61,64,1,3,True,False,False,2024-03-06
+U0145,Electronics,174.44,180,58,49,83,7,2,True,False,False,2024-01-10
+U0146,Fashion,33.23,183,34,74,52,4,2,False,False,True,2024-01-01
+U0147,Sports,65.46,128,29,9,78,1,0,False,False,True,2024-04-29
+U0148,Home & Kitchen,165.02,221,64,83,57,2,0,True,False,False,2024-02-06
+U0149,Sports,188.59,209,58,91,30,2,3,True,False,False,2024-02-12
+U0150,Fashion,23.13,118,70,-3,64,7,4,False,False,True,2024-02-21
+U0151,Electronics,146.84,204,38,74,88,2,0,False,False,True,2024-02-24
+U0152,Beauty,196.15,175,59,106,52,3,0,False,False,True,2024-02-15
+U0153,Electronics,185.36,204,62,102,74,2,1,False,False,True,2024-03-03
+U0154,Beauty,195.89,220,54,98,81,5,3,False,False,True,2024-04-11
+U0155,Sports,98.87,211,52,53,46,1,3,False,False,True,2024-05-22
+U0156,Beauty,145.18,140,16,74,40,2,2,True,False,False,2024-04-08
+U0157,Sports,50.32,230,73,128,60,2,3,False,False,True,2024-04-26
+U0158,Home & Kitchen,166.48,114,63,29,52,4,2,False,False,True,2024-06-19
+U0159,Electronics,23.28,210,65,52,59,5,4,False,True,False,2024-01-19
+U0160,Fashion,38.26,112,58,25,43,3,1,False,False,True,2024-06-12
+U0161,Electronics,149.17,192,58,92,79,4,1,True,False,False,2024-02-08
+U0162,Beauty,114.53,155,66,50,66,7,0,False,False,True,2024-06-20
+U0163,Electronics,27.81,198,62,80,65,1,1,False,False,True,2024-01-09
+U0164,Beauty,136.39,161,38,94,63,4,1,False,False,True,2024-05-31
+U0165,Electronics,168.07,252,43,95,48,7,0,False,False,True,2024-04-17
+U0166,Electronics,175.3,172,57,91,57,2,0,False,False,True,2024-03-18
+U0167,Sports,133.76,206,29,74,88,1,0,True,False,False,2024-01-24
+U0168,Home & Kitchen,43.11,192,49,9,68,5,0,False,True,False,2024-06-12
+U0169,Home & Kitchen,54.54,135,45,35,57,2,3,False,False,True,2024-01-05
+U0170,Fashion,32.59,126,76,92,73,2,2,False,False,True,2024-03-26
+U0171,Fashion,140.51,246,68,72,59,5,4,False,False,True,2024-01-31
+U0172,Electronics,155.87,166,36,121,55,4,3,True,False,False,2024-01-03
+U0173,Sports,186.89,158,31,91,71,6,1,False,False,True,2024-02-01
+U0174,Electronics,42.99,200,71,23,46,5,1,False,False,True,2024-03-15
+U0175,Sports,168.55,187,58,99,81,4,0,False,False,True,2024-02-11
+U0176,Fashion,117.15,239,81,134,63,7,3,True,False,False,2024-01-14
+U0177,Sports,34.57,132,52,24,79,2,0,False,False,True,2024-01-25
+U0178,Electronics,106.28,216,28,77,73,5,4,False,False,True,2024-05-15
+U0179,Sports,106.08,116,60,96,45,5,3,False,False,True,2024-05-13
+U0180,Sports,20.06,181,55,17,36,2,1,False,False,True,2024-03-29
+U0181,Fashion,30.47,157,51,40,49,4,0,False,True,False,2024-01-04
+U0182,Fashion,133.97,150,45,75,52,2,4,False,False,True,2024-04-25
+U0183,Home & Kitchen,92.86,129,86,41,100,5,4,True,False,False,2024-05-09
+U0184,Electronics,44.08,234,52,93,71,5,0,False,False,True,2024-01-13
+U0185,Fashion,22.18,140,59,0,90,7,4,False,False,True,2024-01-26
+U0186,Electronics,42.9,164,71,77,67,5,1,False,False,True,2024-01-21
+U0187,Electronics,192.12,198,63,98,57,5,3,True,False,False,2024-02-03
+U0188,Fashion,89.54,119,54,86,74,4,0,False,True,False,2024-03-27
+U0189,Fashion,142.44,165,63,56,45,7,2,True,False,False,2024-05-14
+U0190,Beauty,161.09,136,24,121,62,2,3,True,False,False,2024-03-21
+U0191,Electronics,73.18,204,86,18,52,6,3,False,True,False,2024-03-18
+U0192,Fashion,32.47,178,71,42,70,3,1,False,True,False,2024-04-27
+U0193,Home & Kitchen,107.48,181,76,63,65,1,1,True,False,False,2024-06-01
+U0194,Beauty,87.68,93,79,77,48,3,0,False,False,True,2024-04-29
+U0195,Sports,198.63,131,82,81,68,6,4,False,False,True,2024-05-05
+U0196,Beauty,171.56,215,74,64,67,6,3,False,False,True,2024-01-29
+U0197,Home & Kitchen,151.03,192,46,60,59,6,2,True,False,False,2024-06-13
+U0198,Beauty,126.26,104,61,135,69,5,1,False,False,True,2024-05-23
+U0199,Home & Kitchen,166.12,201,66,68,50,1,1,False,False,True,2024-05-28
+U0200,Fashion,151.95,132,68,119,50,2,1,False,True,False,2024-02-23
+U0201,Beauty,169.88,210,82,105,67,2,3,False,False,True,2024-04-20
+U0202,Sports,100.75,203,66,47,81,7,4,True,False,False,2024-02-07
+U0203,Home & Kitchen,50.04,163,36,74,56,3,4,False,False,True,2024-03-20
+U0204,Sports,60.58,170,62,112,54,4,3,False,False,True,2024-05-26
+U0205,Fashion,109.69,224,47,113,70,4,0,False,False,True,2024-05-25
+U0206,Home & Kitchen,86.86,210,77,68,51,7,2,False,False,True,2024-05-22
+U0207,Home & Kitchen,93.78,165,81,137,83,5,1,True,False,False,2024-02-19
+U0208,Home & Kitchen,49.75,208,93,91,71,3,4,False,False,True,2024-05-26
+U0209,Beauty,66.67,221,56,40,66,2,4,False,False,True,2024-04-09
+U0210,Home & Kitchen,44.03,188,52,-21,57,6,0,False,False,True,2024-06-22
+U0211,Sports,129.84,195,48,98,61,4,1,True,False,False,2024-06-06
+U0212,Beauty,26.53,141,40,23,30,6,3,False,False,True,2024-03-13
+U0213,Electronics,107.76,83,77,108,55,3,3,True,False,False,2024-05-22
+U0214,Electronics,178.78,226,52,103,78,5,2,False,False,True,2024-03-27
+U0215,Sports,55.66,126,108,51,65,1,0,False,False,True,2024-06-26
+U0216,Beauty,149.6,147,56,101,88,4,1,False,False,True,2024-02-12
+U0217,Sports,32.18,195,96,47,47,5,4,False,False,True,2024-01-02
+U0218,Home & Kitchen,139.55,171,57,86,76,7,3,False,False,True,2024-02-28
+U0219,Home & Kitchen,102.66,154,44,77,45,5,3,False,False,True,2024-04-01
+U0220,Home & Kitchen,65.99,183,72,59,83,6,2,False,False,True,2024-02-13
+U0221,Beauty,116.97,141,59,115,67,3,4,True,False,False,2024-02-20
+U0222,Sports,55.21,230,45,26,43,7,1,False,False,True,2024-02-11
+U0223,Fashion,100.57,130,64,50,79,6,0,False,False,True,2024-05-08
+U0224,Home & Kitchen,26.01,234,44,36,74,6,2,False,False,True,2024-02-01
+U0225,Home & Kitchen,41.18,145,82,49,64,6,4,False,True,False,2024-06-10
+U0226,Home & Kitchen,49.87,172,79,79,98,2,1,False,False,True,2024-05-05
+U0227,Fashion,88.22,199,55,97,53,4,3,False,False,True,2024-05-10
+U0228,Electronics,178.37,115,63,75,84,2,1,False,False,True,2024-03-15
+U0229,Home & Kitchen,137.21,119,84,87,78,4,4,False,False,True,2024-01-16
+U0230,Electronics,39.14,143,70,71,54,7,4,False,False,True,2024-02-26
+U0231,Home & Kitchen,74.71,200,63,58,67,5,1,False,False,True,2024-04-24
+U0232,Electronics,183.3,206,97,86,45,6,2,False,False,True,2024-05-26
+U0233,Home & Kitchen,195.82,172,41,84,66,3,2,False,False,True,2024-06-18
+U0234,Home & Kitchen,145.88,220,101,104,93,6,4,False,False,True,2024-03-01
+U0235,Home & Kitchen,32.3,111,70,68,46,3,3,False,False,True,2024-01-08
+U0236,Beauty,177.91,132,34,120,61,4,2,True,False,False,2024-01-11
+U0237,Beauty,199.18,182,83,66,63,5,0,True,False,False,2024-03-08
+U0238,Home & Kitchen,176.34,135,57,65,52,5,2,True,False,False,2024-02-07
+U0239,Home & Kitchen,126.51,139,75,65,60,5,2,True,False,False,2024-03-26
+U0240,Sports,67.28,171,25,72,56,5,3,False,True,False,2024-01-06
+U0241,Home & Kitchen,28.22,162,46,14,58,5,3,False,False,True,2024-02-25
+U0242,Beauty,126.36,226,62,77,71,6,1,False,False,True,2024-04-16
+U0243,Home & Kitchen,27.99,213,48,71,51,3,0,False,False,True,2024-02-08
+U0244,Electronics,108.84,164,46,55,32,5,4,True,False,False,2024-04-18
+U0245,Home & Kitchen,129.42,216,49,93,50,6,0,False,True,False,2024-05-06
+U0246,Fashion,139.28,187,43,112,61,3,0,True,False,False,2024-06-15
+U0247,Sports,94.28,233,86,95,73,1,0,False,True,False,2024-02-08
+U0248,Beauty,177.27,155,67,61,61,6,3,True,False,False,2024-06-11
+U0249,Home & Kitchen,100.79,172,44,85,37,5,2,False,True,False,2024-05-25
+U0250,Sports,92.7,183,43,96,75,3,2,True,False,False,2024-06-04
+U0251,Beauty,124.27,165,64,83,58,7,1,True,False,False,2024-06-04
+U0252,Electronics,97.5,141,51,91,57,7,2,False,False,True,2024-05-05
+U0253,Beauty,127.28,228,62,127,90,1,4,True,False,False,2024-06-26
+U0254,Sports,107.41,180,50,87,66,6,2,True,False,False,2024-02-20
+U0255,Electronics,24.2,169,91,64,55,2,3,False,True,False,2024-04-10
+U0256,Sports,105.32,185,59,68,61,1,4,False,False,True,2024-01-22
+U0257,Sports,117.45,187,36,129,63,2,1,False,False,True,2024-06-08
+U0258,Beauty,147.62,181,33,62,71,1,3,False,False,True,2024-01-24
+U0259,Electronics,199.95,192,52,105,50,6,0,False,False,True,2024-05-31
+U0260,Beauty,131.72,162,34,89,51,3,4,False,False,True,2024-04-07
+U0261,Beauty,149.99,223,61,97,54,1,3,True,False,False,2024-06-17
+U0262,Electronics,177.88,195,59,118,59,6,2,False,False,True,2024-06-09
+U0263,Fashion,121.29,263,36,84,70,3,1,False,False,True,2024-04-01
+U0264,Sports,168.95,196,89,119,56,6,2,False,True,False,2024-03-09
+U0265,Home & Kitchen,111.88,206,63,89,54,6,1,False,False,True,2024-02-11
+U0266,Sports,133.86,223,69,120,46,3,2,False,False,True,2024-04-23
+U0267,Electronics,141.83,158,77,102,70,5,3,True,False,False,2024-05-07
+U0268,Electronics,165.65,193,73,84,46,4,2,False,False,True,2024-04-08
+U0269,Sports,118.84,223,97,72,65,6,3,False,False,True,2024-03-06
+U0270,Sports,33.12,115,44,30,45,6,2,False,False,True,2024-04-27
+U0271,Beauty,77.87,118,57,51,60,5,2,False,False,True,2024-02-26
+U0272,Sports,156.73,203,43,86,76,4,1,False,False,True,2024-01-14
+U0273,Sports,103.37,149,39,103,33,3,1,True,False,False,2024-01-12
+U0274,Electronics,109.41,152,51,76,62,7,0,False,False,True,2024-04-02
+U0275,Home & Kitchen,28.43,218,39,28,76,1,2,False,True,False,2024-05-26
+U0276,Sports,121.7,188,81,43,42,1,1,False,False,True,2024-06-05
+U0277,Sports,89.78,236,78,114,78,1,3,False,False,True,2024-06-23
+U0278,Fashion,189.92,172,25,89,45,1,2,True,False,False,2024-02-16
+U0279,Beauty,39.98,230,72,55,40,2,0,False,False,True,2024-03-13
+U0280,Electronics,176.56,213,86,106,71,1,3,True,False,False,2024-01-18
+U0281,Sports,152.68,166,99,69,62,5,0,True,False,False,2024-02-18
+U0282,Fashion,40.07,110,62,11,42,4,1,False,True,False,2024-06-11
+U0283,Electronics,108.72,211,11,88,60,4,1,False,False,True,2024-03-05
+U0284,Electronics,76.14,208,74,60,60,5,1,False,True,False,2024-06-23
+U0285,Home & Kitchen,165.29,165,48,92,83,6,3,True,False,False,2024-01-16
+U0286,Fashion,122.26,203,99,98,71,7,0,False,False,True,2024-02-14
+U0287,Beauty,91.64,164,56,71,48,7,3,False,False,True,2024-01-04
+U0288,Fashion,192.4,180,64,58,50,2,0,True,False,False,2024-01-26
+U0289,Beauty,172.49,134,41,90,65,3,2,False,False,True,2024-03-05
+U0290,Fashion,82.13,170,69,114,58,1,1,False,True,False,2024-01-05
+U0291,Electronics,109.52,112,45,72,78,6,1,False,False,True,2024-03-18
+U0292,Electronics,118.38,157,58,84,41,3,3,True,False,False,2024-06-09
+U0293,Sports,44.66,180,63,90,43,4,2,False,True,False,2024-02-17
+U0294,Sports,93.2,181,72,84,37,6,1,False,False,True,2024-06-02
+U0295,Electronics,22.55,201,75,84,45,2,1,False,False,True,2024-01-08
+U0296,Fashion,49.1,252,56,67,40,3,3,False,False,True,2024-03-28
+U0297,Sports,157.44,192,81,101,68,4,1,True,False,False,2024-06-19
+U0298,Beauty,28.29,160,69,84,60,3,0,False,False,True,2024-04-02
+U0299,Fashion,106.56,148,66,71,36,1,4,False,False,True,2024-03-11
+U0300,Beauty,86.91,236,47,43,75,4,4,False,False,True,2024-03-31
+U0301,Home & Kitchen,94.81,147,74,62,70,3,2,True,False,False,2024-05-28
+U0302,Fashion,113.01,147,79,109,55,5,3,False,False,True,2024-01-23
+U0303,Sports,105.74,121,59,58,65,7,3,True,False,False,2024-03-08
+U0304,Sports,73.14,175,80,33,78,2,0,False,False,True,2024-06-25
+U0305,Home & Kitchen,117.04,157,26,107,21,2,4,True,False,False,2024-03-01
+U0306,Home & Kitchen,98.75,156,40,110,80,5,1,True,False,False,2024-02-19
+U0307,Beauty,181.29,157,74,74,54,7,3,True,False,False,2024-02-08
+U0308,Home & Kitchen,59.69,190,91,41,44,2,1,False,False,True,2024-02-01
+U0309,Fashion,50.12,196,88,66,37,1,2,False,False,True,2024-05-28
+U0310,Fashion,120.82,208,79,59,57,7,2,True,False,False,2024-01-01
+U0311,Home & Kitchen,41.97,171,58,66,43,1,0,False,False,True,2024-03-16
+U0312,Home & Kitchen,140.79,245,17,85,30,4,1,False,False,True,2024-04-22
+U0313,Sports,24.53,119,52,72,68,1,2,False,False,True,2024-01-27
+U0314,Home & Kitchen,106.81,196,53,104,75,6,2,False,False,True,2024-02-26
+U0315,Home & Kitchen,163.4,207,32,120,63,4,0,False,True,False,2024-04-22
+U0316,Beauty,23.56,130,51,66,57,4,4,False,False,True,2024-04-27
+U0317,Fashion,64.48,153,55,80,42,6,3,False,True,False,2024-02-02
+U0318,Electronics,135.51,224,88,81,40,5,1,False,True,False,2024-03-03
+U0319,Home & Kitchen,97.76,126,61,127,50,3,0,False,False,True,2024-03-11
+U0320,Home & Kitchen,67.57,176,31,26,44,6,1,False,False,True,2024-06-19
+U0321,Fashion,127.16,175,45,79,88,2,4,True,False,False,2024-02-03
+U0322,Beauty,146.68,220,19,138,51,3,3,False,False,True,2024-01-02
+U0323,Beauty,175.9,202,66,99,40,4,0,False,False,True,2024-04-22
+U0324,Beauty,89.41,182,74,108,81,6,0,False,False,True,2024-03-14
+U0325,Fashion,21.5,145,57,57,62,7,3,False,False,True,2024-04-02
+U0326,Electronics,112.29,190,29,120,75,7,0,True,False,False,2024-05-30
+U0327,Home & Kitchen,29.0,141,22,61,39,6,1,False,False,True,2024-03-22
+U0328,Electronics,164.92,123,64,125,70,3,1,False,False,True,2024-03-13
+U0329,Beauty,57.12,156,81,39,80,3,3,False,False,True,2024-06-16
+U0330,Electronics,99.66,201,63,78,33,4,4,True,False,False,2024-04-16
+U0331,Home & Kitchen,108.4,160,88,58,72,5,4,True,False,False,2024-04-01
+U0332,Home & Kitchen,139.56,185,63,72,64,4,3,True,False,False,2024-01-27
+U0333,Fashion,112.7,94,70,116,52,7,4,False,False,True,2024-02-05
+U0334,Electronics,133.8,123,44,71,43,5,2,False,True,False,2024-02-08
+U0335,Electronics,54.9,196,76,54,62,1,0,False,False,True,2024-01-29
+U0336,Home & Kitchen,102.65,243,47,84,23,7,4,True,False,False,2024-05-13
+U0337,Beauty,162.1,194,23,65,33,2,1,False,False,True,2024-04-24
+U0338,Electronics,60.03,277,68,15,51,4,2,False,False,True,2024-05-16
+U0339,Electronics,94.84,233,13,117,75,2,1,True,False,False,2024-05-20
+U0340,Electronics,176.69,201,104,96,46,5,1,True,False,False,2024-01-17
+U0341,Sports,57.13,214,55,50,38,1,0,False,False,True,2024-06-19
+U0342,Beauty,32.43,284,37,86,74,1,3,False,False,True,2024-03-13
+U0343,Beauty,116.42,194,67,88,78,1,4,True,False,False,2024-03-23
+U0344,Home & Kitchen,167.71,163,9,89,57,2,3,False,True,False,2024-04-13
+U0345,Beauty,194.25,187,48,85,50,5,2,False,False,True,2024-03-07
+U0346,Sports,59.62,129,30,45,50,4,2,False,False,True,2024-05-01
+U0347,Fashion,82.99,172,73,97,64,7,3,True,False,False,2024-03-01
+U0348,Beauty,38.66,184,48,85,26,6,1,False,False,True,2024-04-08
+U0349,Fashion,140.81,236,73,78,52,1,2,False,False,True,2024-01-21
+U0350,Fashion,137.74,187,78,64,65,6,2,False,False,True,2024-02-26
+U0351,Fashion,63.47,165,31,50,73,1,1,False,False,True,2024-01-02
+U0352,Beauty,44.06,107,18,47,68,1,2,False,False,True,2024-06-14
+U0353,Beauty,154.68,186,29,86,79,3,3,True,False,False,2024-05-14
+U0354,Home & Kitchen,67.63,221,70,67,71,4,1,False,False,True,2024-04-10
+U0355,Home & Kitchen,154.61,163,49,47,56,3,4,True,False,False,2024-02-29
+U0356,Sports,27.02,130,83,66,55,6,1,False,False,True,2024-01-02
+U0357,Electronics,154.64,203,77,105,75,3,2,True,False,False,2024-04-04
+U0358,Electronics,27.26,139,55,49,57,3,3,False,False,True,2024-02-17
+U0359,Sports,76.2,189,69,30,53,2,2,False,False,True,2024-01-03
+U0360,Electronics,132.43,189,80,93,60,2,4,False,False,True,2024-06-19
+U0361,Beauty,124.19,222,63,52,39,5,2,False,False,True,2024-05-28
+U0362,Beauty,196.6,224,70,107,83,3,4,True,False,False,2024-05-25
+U0363,Electronics,85.24,188,73,93,52,6,2,False,True,False,2024-03-05
+U0364,Electronics,134.47,131,67,80,87,6,1,False,False,True,2024-05-27
+U0365,Electronics,143.37,100,18,104,64,5,4,False,False,True,2024-03-06
+U0366,Electronics,123.07,195,55,133,83,6,3,True,False,False,2024-01-08
+U0367,Beauty,31.97,186,57,15,69,3,4,False,False,True,2024-06-24
+U0368,Fashion,87.58,189,63,83,55,1,0,True,False,False,2024-01-08
+U0369,Fashion,189.34,162,66,69,30,1,1,True,False,False,2024-04-03
+U0370,Electronics,75.09,237,65,20,55,2,1,False,False,True,2024-06-08
+U0371,Home & Kitchen,50.15,111,50,34,75,6,3,False,False,True,2024-05-17
+U0372,Beauty,66.16,234,37,40,64,7,1,False,False,True,2024-01-31
+U0373,Electronics,74.44,234,65,55,44,6,2,False,False,True,2024-06-20
+U0374,Fashion,69.26,146,59,2,54,2,4,False,False,True,2024-01-09
+U0375,Home & Kitchen,54.33,205,19,54,44,4,1,False,False,True,2024-03-22
+U0376,Home & Kitchen,104.76,209,99,117,79,2,3,True,False,False,2024-03-29
+U0377,Electronics,112.49,181,86,92,85,4,0,False,False,True,2024-03-17
+U0378,Electronics,139.1,188,38,75,47,5,1,True,False,False,2024-05-29
+U0379,Fashion,128.69,242,100,121,51,2,2,True,False,False,2024-03-16
+U0380,Sports,120.22,196,69,102,45,6,4,True,False,False,2024-03-24
+U0381,Home & Kitchen,64.94,191,67,83,70,1,0,False,False,True,2024-05-22
+U0382,Sports,55.91,140,44,67,62,5,4,False,False,True,2024-06-04
+U0383,Electronics,156.9,178,35,138,38,5,1,False,False,True,2024-01-13
+U0384,Beauty,141.39,131,73,80,90,4,0,False,True,False,2024-02-26
+U0385,Home & Kitchen,98.87,168,65,88,53,7,3,True,False,False,2024-05-15
+U0386,Fashion,70.59,163,37,38,78,3,0,False,False,True,2024-06-08
+U0387,Electronics,120.16,188,64,85,69,5,2,True,False,False,2024-02-23
+U0388,Home & Kitchen,35.76,155,27,25,41,3,3,False,False,True,2024-01-17
+U0389,Fashion,137.61,155,41,124,84,1,2,False,False,True,2024-06-12
+U0390,Fashion,193.4,215,89,74,56,1,1,True,False,False,2024-02-17
+U0391,Electronics,170.22,205,56,98,42,6,4,True,False,False,2024-01-25
+U0392,Home & Kitchen,184.38,127,77,76,46,3,0,True,False,False,2024-01-15
+U0393,Electronics,103.23,164,71,108,66,4,3,True,False,False,2024-03-27
+U0394,Sports,73.79,174,41,53,61,4,0,False,False,True,2024-04-25
+U0395,Home & Kitchen,41.58,189,94,48,32,4,0,False,False,True,2024-01-21
+U0396,Beauty,125.05,115,35,91,56,3,2,True,False,False,2024-02-09
+U0397,Beauty,91.91,198,70,94,46,5,4,False,True,False,2024-03-13
+U0398,Beauty,181.23,207,79,114,64,7,1,True,False,False,2024-05-02
+U0399,Electronics,154.67,117,67,124,54,2,4,True,False,False,2024-06-10
+U0400,Home & Kitchen,29.06,185,53,11,56,1,0,False,False,True,2024-06-18
+U0401,Home & Kitchen,168.24,176,86,57,39,2,4,False,False,True,2024-05-24
+U0402,Sports,170.23,207,55,57,64,7,4,True,False,False,2024-01-27
+U0403,Fashion,160.67,145,46,86,48,2,3,False,False,True,2024-05-13
+U0404,Electronics,49.02,186,61,93,67,4,2,False,True,False,2024-03-03
+U0405,Home & Kitchen,188.93,156,64,107,29,4,4,True,False,False,2024-05-04
+U0406,Fashion,87.22,161,54,63,33,7,3,False,False,True,2024-02-09
+U0407,Beauty,48.23,132,54,53,75,7,2,False,False,True,2024-06-07
+U0408,Fashion,192.46,194,54,124,81,2,1,True,False,False,2024-04-23
+U0409,Fashion,141.94,245,49,82,64,2,4,False,False,True,2024-04-17
+U0410,Fashion,88.23,172,66,88,78,4,2,False,False,True,2024-03-07
+U0411,Fashion,169.13,220,81,62,48,6,2,True,False,False,2024-01-22
+U0412,Sports,43.83,239,30,87,56,4,0,False,False,True,2024-01-18
+U0413,Sports,41.67,128,71,61,31,4,1,False,False,True,2024-04-21
+U0414,Fashion,99.61,206,77,63,79,3,3,False,True,False,2024-02-17
+U0415,Fashion,49.34,165,49,35,58,1,2,False,True,False,2024-01-18
+U0416,Beauty,174.43,152,80,110,44,4,1,True,False,False,2024-02-28
+U0417,Home & Kitchen,116.37,242,68,90,43,4,3,True,False,False,2024-05-20
+U0418,Fashion,169.83,156,73,105,51,4,4,False,True,False,2024-06-23
+U0419,Fashion,176.72,63,52,64,35,2,4,False,False,True,2024-03-04
+U0420,Fashion,73.35,183,77,29,79,2,4,False,False,True,2024-04-09
+U0421,Electronics,125.27,223,48,57,41,1,2,True,False,False,2024-05-26
+U0422,Fashion,136.66,191,67,93,43,5,3,True,False,False,2024-03-27
+U0423,Home & Kitchen,152.83,236,37,80,56,7,3,False,False,True,2024-05-26
+U0424,Fashion,50.43,229,45,106,61,2,2,False,False,True,2024-04-25
+U0425,Fashion,100.36,241,82,145,60,7,2,True,False,False,2024-03-28
+U0426,Home & Kitchen,168.19,238,65,106,49,4,3,True,False,False,2024-01-19
+U0427,Beauty,42.67,161,77,72,85,2,3,False,False,True,2024-01-30
+U0428,Electronics,88.06,207,58,119,40,6,4,False,False,True,2024-01-22
+U0429,Electronics,41.96,153,66,10,85,2,0,False,True,False,2024-01-10
+U0430,Home & Kitchen,34.69,137,98,17,62,7,0,False,False,True,2024-03-18
+U0431,Electronics,91.62,195,85,107,28,2,1,False,True,False,2024-03-16
+U0432,Fashion,47.12,215,74,71,52,6,2,False,False,True,2024-05-30
+U0433,Sports,20.2,144,45,79,81,7,3,False,False,True,2024-05-23
+U0434,Fashion,182.49,188,55,88,71,3,3,False,False,True,2024-03-27
+U0435,Beauty,151.21,164,65,57,48,7,4,True,False,False,2024-02-04
+U0436,Home & Kitchen,181.78,233,64,128,43,7,0,False,False,True,2024-06-20
+U0437,Home & Kitchen,37.4,236,10,81,65,7,0,False,False,True,2024-03-21
+U0438,Beauty,108.03,190,81,65,81,4,3,False,False,True,2024-04-18
+U0439,Sports,66.21,167,86,66,76,4,3,False,False,True,2024-04-20
+U0440,Sports,131.08,165,68,88,45,4,2,False,False,True,2024-02-08
+U0441,Home & Kitchen,195.59,149,59,88,57,3,3,False,False,True,2024-04-22
+U0442,Sports,130.45,243,71,124,39,2,3,False,False,True,2024-06-19
+U0443,Beauty,189.48,249,64,77,73,1,1,False,False,True,2024-01-11
+U0444,Electronics,86.6,237,64,109,33,1,4,True,False,False,2024-04-06
+U0445,Home & Kitchen,111.07,198,40,61,34,1,2,True,False,False,2024-04-11
+U0446,Beauty,89.71,151,99,76,62,6,0,False,False,True,2024-06-17
+U0447,Beauty,52.49,187,25,29,52,4,0,False,False,True,2024-05-11
+U0448,Beauty,57.59,183,46,74,63,5,2,False,False,True,2024-02-05
+U0449,Beauty,117.25,184,44,84,72,3,2,True,False,False,2024-01-31
+U0450,Home & Kitchen,127.22,200,89,146,53,5,4,False,False,True,2024-01-01
+U0451,Sports,78.16,241,28,46,81,6,4,False,False,True,2024-01-30
+U0452,Home & Kitchen,141.01,235,58,75,72,7,1,True,False,False,2024-06-28
+U0453,Electronics,24.34,172,32,59,63,7,1,False,False,True,2024-01-11
+U0454,Beauty,168.74,108,81,96,80,1,0,False,False,True,2024-03-25
+U0455,Electronics,94.55,182,71,56,67,5,4,False,False,True,2024-02-11
+U0456,Home & Kitchen,71.01,186,84,85,38,3,2,False,True,False,2024-01-10
+U0457,Beauty,56.41,158,57,57,22,7,1,False,False,True,2024-03-24
+U0458,Sports,105.4,222,115,77,55,2,0,False,False,True,2024-01-22
+U0459,Fashion,117.43,163,62,78,56,1,3,True,False,False,2024-06-02
+U0460,Electronics,156.22,143,69,93,54,6,4,False,True,False,2024-02-12
+U0461,Home & Kitchen,119.85,226,87,82,20,4,3,True,False,False,2024-03-08
+U0462,Beauty,51.87,241,73,26,36,1,3,False,False,True,2024-04-27
+U0463,Sports,131.16,196,33,81,48,7,0,False,False,True,2024-05-26
+U0464,Sports,198.65,200,53,77,68,3,2,True,False,False,2024-04-28
+U0465,Home & Kitchen,130.21,155,76,70,80,6,0,False,True,False,2024-02-06
+U0466,Home & Kitchen,144.57,169,38,34,76,4,2,False,False,True,2024-06-21
+U0467,Sports,43.94,234,36,-15,52,3,1,False,False,True,2024-03-27
+U0468,Home & Kitchen,63.88,135,71,23,49,7,2,False,True,False,2024-06-18
+U0469,Fashion,105.14,181,57,119,47,5,1,True,False,False,2024-02-09
+U0470,Sports,129.82,135,59,76,36,1,1,False,False,True,2024-02-10
+U0471,Fashion,109.32,219,41,91,54,3,0,False,False,True,2024-05-31
+U0472,Fashion,25.57,144,87,40,51,1,4,False,False,True,2024-06-25
+U0473,Fashion,175.1,217,63,121,65,6,2,True,False,False,2024-03-13
+U0474,Electronics,122.98,157,44,74,48,5,4,True,False,False,2024-05-13
+U0475,Beauty,126.14,202,43,108,74,5,0,False,True,False,2024-01-15
+U0476,Beauty,89.74,163,75,64,46,1,3,True,False,False,2024-03-09
+U0477,Fashion,102.53,256,75,101,62,7,0,False,False,True,2024-01-08
+U0478,Home & Kitchen,134.93,164,56,80,39,4,0,True,False,False,2024-02-21
+U0479,Fashion,112.2,199,63,120,67,5,1,True,False,False,2024-06-27
+U0480,Beauty,179.53,173,56,79,57,1,4,True,False,False,2024-05-01
+U0481,Fashion,123.51,180,30,72,33,3,2,False,False,True,2024-05-05
+U0482,Beauty,55.75,184,61,83,49,7,0,False,False,True,2024-04-11
+U0483,Home & Kitchen,135.48,169,69,81,97,7,2,False,False,True,2024-01-10
+U0484,Fashion,157.64,197,43,93,65,1,2,True,False,False,2024-01-26
+U0485,Fashion,63.84,164,56,29,58,7,2,False,False,True,2024-03-12
+U0486,Fashion,176.83,217,45,70,62,3,4,False,False,True,2024-04-13
+U0487,Home & Kitchen,174.74,201,79,59,85,1,2,False,False,True,2024-06-24
+U0488,Electronics,169.17,201,76,120,75,1,3,True,False,False,2024-01-24
+U0489,Beauty,45.06,117,77,37,56,2,3,False,False,True,2024-01-08
+U0490,Beauty,145.13,218,66,87,61,7,3,True,False,False,2024-03-18
+U0491,Electronics,81.94,71,78,90,75,3,1,False,True,False,2024-04-10
+U0492,Electronics,139.37,117,94,124,54,2,1,True,False,False,2024-05-07
+U0493,Home & Kitchen,95.41,113,54,92,84,6,0,True,False,False,2024-03-09
+U0494,Beauty,66.73,148,112,67,103,2,4,False,False,True,2024-06-14
+U0495,Home & Kitchen,151.91,194,72,109,45,5,1,True,False,False,2024-01-27
+U0496,Beauty,87.47,238,76,87,53,5,2,False,False,True,2024-02-08
+U0497,Electronics,166.71,192,68,87,60,7,1,False,True,False,2024-04-15
+U0498,Beauty,121.24,216,45,83,73,2,0,False,False,True,2024-06-23
+U0499,Electronics,92.63,206,48,115,52,1,0,True,False,False,2024-04-22
+U0500,Sports,62.04,109,69,4,41,4,4,False,False,True,2024-06-17
+U0501,Home & Kitchen,116.67,161,79,118,42,3,2,False,False,True,2024-02-26
+U0502,Sports,32.7,187,86,64,53,5,1,False,False,True,2024-03-20
+U0503,Sports,40.8,180,85,51,63,2,4,False,False,True,2024-03-18
+U0504,Home & Kitchen,100.18,245,75,84,39,1,3,False,False,True,2024-05-08
+U0505,Fashion,48.04,145,61,18,33,2,4,False,True,False,2024-05-14
+U0506,Beauty,66.97,211,69,58,50,2,0,False,False,True,2024-03-20
+U0507,Electronics,196.63,232,48,119,37,2,0,True,False,False,2024-06-17
+U0508,Beauty,115.6,208,70,101,63,4,1,False,False,True,2024-03-11
+U0509,Sports,168.47,200,97,79,37,3,3,False,False,True,2024-02-25
+U0510,Beauty,125.57,244,63,67,69,7,3,False,False,True,2024-04-23
+U0511,Fashion,179.06,231,37,80,57,6,0,False,False,True,2024-06-21
+U0512,Home & Kitchen,118.19,188,31,104,53,4,0,True,False,False,2024-03-08
+U0513,Home & Kitchen,186.69,206,43,115,61,2,1,False,False,True,2024-04-10
+U0514,Sports,127.89,188,56,156,60,5,2,False,True,False,2024-01-15
+U0515,Beauty,58.98,258,57,68,39,3,1,False,False,True,2024-02-11
+U0516,Electronics,119.64,155,25,118,45,4,3,False,False,True,2024-04-26
+U0517,Sports,128.25,202,19,80,59,2,4,True,False,False,2024-04-01
+U0518,Fashion,131.46,264,54,81,56,1,4,False,False,True,2024-03-03
+U0519,Fashion,39.1,85,74,80,66,2,3,False,False,True,2024-06-09
+U0520,Sports,147.31,166,27,83,54,2,1,True,False,False,2024-03-27
+U0521,Sports,63.62,218,69,20,62,3,3,False,False,True,2024-02-09
+U0522,Home & Kitchen,158.55,182,67,121,40,4,1,True,False,False,2024-01-12
+U0523,Beauty,171.58,117,80,96,39,5,2,False,False,True,2024-04-10
+U0524,Fashion,159.82,166,67,59,56,7,2,False,False,True,2024-04-02
+U0525,Electronics,71.57,246,62,62,72,5,2,False,False,True,2024-04-28
+U0526,Electronics,191.56,193,63,47,62,2,0,True,False,False,2024-05-24
+U0527,Home & Kitchen,162.54,176,87,115,75,3,1,False,False,True,2024-01-12
+U0528,Electronics,157.2,129,67,117,82,2,2,False,False,True,2024-05-03
+U0529,Home & Kitchen,113.48,202,49,138,48,5,4,True,False,False,2024-02-19
+U0530,Fashion,32.55,170,77,75,45,5,3,False,False,True,2024-03-26
+U0531,Electronics,80.54,245,67,68,59,5,0,False,False,True,2024-05-05
+U0532,Home & Kitchen,102.36,239,57,82,84,2,0,False,True,False,2024-06-28
+U0533,Beauty,88.04,178,67,78,79,7,4,True,False,False,2024-01-31
+U0534,Fashion,28.13,227,55,36,36,3,2,False,True,False,2024-04-23
+U0535,Home & Kitchen,82.32,128,86,112,64,7,3,True,False,False,2024-06-25
+U0536,Electronics,193.93,243,76,111,38,7,2,False,False,True,2024-02-23
+U0537,Fashion,50.56,173,42,19,62,3,4,False,True,False,2024-01-03
+U0538,Sports,173.37,208,116,87,65,5,1,False,True,False,2024-03-28
+U0539,Electronics,82.25,161,68,55,62,6,1,False,False,True,2024-05-22
+U0540,Sports,56.32,187,65,20,75,5,0,False,False,True,2024-05-11
+U0541,Home & Kitchen,60.64,162,62,40,29,3,4,False,True,False,2024-05-30
+U0542,Beauty,191.38,195,68,52,46,1,3,True,False,False,2024-03-09
+U0543,Home & Kitchen,184.38,225,52,62,81,1,0,False,False,True,2024-04-10
+U0544,Home & Kitchen,187.29,203,48,86,61,3,1,True,False,False,2024-05-19
+U0545,Fashion,191.82,139,25,106,40,3,2,False,False,True,2024-03-03
+U0546,Electronics,137.65,205,28,62,59,4,1,True,False,False,2024-03-20
+U0547,Sports,30.52,170,22,38,44,3,2,False,False,True,2024-06-22
+U0548,Beauty,179.18,192,38,67,86,7,1,False,False,True,2024-02-18
+U0549,Fashion,144.51,168,61,93,59,2,0,True,False,False,2024-05-03
+U0550,Home & Kitchen,84.75,251,65,107,58,6,3,True,False,False,2024-04-22
+U0551,Fashion,34.98,177,82,52,48,7,3,False,False,True,2024-06-07
+U0552,Electronics,59.73,158,78,51,21,3,4,False,False,True,2024-05-25
+U0553,Home & Kitchen,51.62,253,62,78,53,2,0,False,True,False,2024-05-01
+U0554,Sports,102.86,141,79,87,43,7,2,False,False,True,2024-02-19
+U0555,Sports,21.89,195,65,82,23,2,0,False,False,True,2024-05-08
+U0556,Beauty,161.33,207,59,91,50,5,1,False,False,True,2024-06-23
+U0557,Beauty,70.86,152,28,30,62,7,4,False,False,True,2024-02-24
+U0558,Home & Kitchen,33.38,252,55,13,50,1,0,False,False,True,2024-03-06
+U0559,Electronics,188.78,208,96,104,62,2,3,False,True,False,2024-01-19
+U0560,Home & Kitchen,151.97,259,105,60,54,4,3,False,False,True,2024-01-29
+U0561,Fashion,60.91,254,68,56,60,1,2,False,False,True,2024-04-08
+U0562,Beauty,22.46,187,18,35,76,5,0,False,False,True,2024-04-18
+U0563,Home & Kitchen,110.81,186,103,102,59,7,0,False,False,True,2024-03-22
+U0564,Beauty,176.24,245,72,71,56,3,0,False,False,True,2024-06-27
+U0565,Sports,192.46,149,35,42,51,7,3,False,False,True,2024-05-04
+U0566,Fashion,29.3,174,49,16,43,5,3,False,False,True,2024-06-26
+U0567,Electronics,21.22,183,91,53,82,1,3,False,False,True,2024-03-11
+U0568,Beauty,142.63,210,90,96,50,6,4,True,False,False,2024-02-27
+U0569,Home & Kitchen,70.09,244,42,41,79,3,1,False,False,True,2024-02-20
+U0570,Home & Kitchen,33.08,157,37,70,92,7,0,False,True,False,2024-02-21
+U0571,Sports,58.44,245,45,35,41,4,2,False,False,True,2024-01-03
+U0572,Electronics,99.99,223,40,56,47,5,3,True,False,False,2024-02-15
+U0573,Beauty,172.08,235,39,80,57,4,1,False,True,False,2024-02-21
+U0574,Electronics,51.68,173,81,78,97,1,4,False,False,True,2024-02-04
+U0575,Home & Kitchen,105.4,214,23,94,74,7,2,False,False,True,2024-03-11
+U0576,Beauty,73.36,162,63,98,30,5,2,False,False,True,2024-03-10
+U0577,Beauty,147.37,189,53,104,70,4,0,True,False,False,2024-04-02
+U0578,Beauty,109.92,148,77,74,71,5,2,False,True,False,2024-03-04
+U0579,Beauty,118.18,196,44,77,66,3,1,True,False,False,2024-06-04
+U0580,Electronics,114.36,131,77,86,72,4,4,True,False,False,2024-03-31
+U0581,Home & Kitchen,76.83,128,71,72,58,5,3,False,True,False,2024-02-22
+U0582,Sports,170.3,155,66,67,74,4,2,False,False,True,2024-03-04
+U0583,Electronics,128.52,110,38,108,65,4,0,False,False,True,2024-01-25
+U0584,Beauty,155.32,125,68,120,65,6,4,False,False,True,2024-06-07
+U0585,Beauty,135.4,190,21,81,26,5,4,True,False,False,2024-03-30
+U0586,Electronics,148.76,143,37,98,47,5,2,True,False,False,2024-06-28
+U0587,Sports,148.83,224,59,90,85,1,2,False,True,False,2024-01-08
+U0588,Electronics,100.31,132,84,107,39,4,1,True,False,False,2024-02-15
+U0589,Electronics,98.85,203,19,95,55,4,4,False,False,True,2024-04-27
+U0590,Electronics,92.21,174,71,91,44,7,4,True,False,False,2024-03-13
+U0591,Electronics,71.13,114,51,62,71,2,1,False,False,True,2024-06-12
+U0592,Beauty,71.08,136,81,65,80,2,3,False,True,False,2024-06-01
+U0593,Fashion,39.02,192,85,82,68,7,1,False,False,True,2024-05-29
+U0594,Sports,154.55,161,75,55,75,6,0,False,True,False,2024-01-03
+U0595,Sports,148.2,158,46,111,59,7,1,True,False,False,2024-02-04
+U0596,Sports,195.7,153,47,69,72,2,2,False,False,True,2024-03-19
+U0597,Electronics,108.81,113,54,84,64,7,3,False,False,True,2024-01-20
+U0598,Beauty,101.52,186,67,66,51,6,3,True,False,False,2024-03-20
+U0599,Sports,96.13,163,66,98,46,5,3,True,False,False,2024-06-12
+U0600,Fashion,35.62,154,50,41,46,4,3,False,False,True,2024-04-12
+U0601,Fashion,23.18,196,4,44,43,2,3,False,False,True,2024-06-24
+U0602,Beauty,141.37,136,75,85,62,4,3,False,False,True,2024-01-29
+U0603,Beauty,97.43,107,48,99,68,4,1,True,False,False,2024-01-09
+U0604,Sports,68.86,126,38,66,75,2,0,False,False,True,2024-06-25
+U0605,Electronics,168.14,207,35,130,35,5,1,True,False,False,2024-01-20
+U0606,Electronics,167.54,214,35,126,60,7,4,True,False,False,2024-05-16
+U0607,Sports,31.12,186,94,66,50,5,0,False,False,True,2024-06-02
+U0608,Home & Kitchen,91.9,198,7,103,64,7,0,True,False,False,2024-05-09
+U0609,Electronics,32.61,209,62,80,59,4,1,False,False,True,2024-02-25
+U0610,Sports,51.31,234,32,45,50,5,2,False,False,True,2024-01-26
+U0611,Home & Kitchen,134.29,164,78,111,56,3,1,False,False,True,2024-05-25
+U0612,Electronics,45.98,166,69,67,47,2,0,False,False,True,2024-04-20
+U0613,Electronics,192.75,237,49,91,55,2,4,False,False,True,2024-06-15
+U0614,Beauty,154.36,133,51,70,30,1,1,True,False,False,2024-05-12
+U0615,Beauty,66.49,195,76,33,16,6,1,False,False,True,2024-05-23
+U0616,Sports,146.37,63,67,80,49,2,1,False,False,True,2024-06-03
+U0617,Sports,149.47,151,64,72,48,2,3,False,False,True,2024-04-08
+U0618,Home & Kitchen,134.68,175,78,56,57,1,3,True,False,False,2024-05-09
+U0619,Fashion,173.56,168,41,123,38,1,3,False,False,True,2024-05-12
+U0620,Fashion,193.61,172,23,68,57,3,3,False,True,False,2024-05-18
+U0621,Home & Kitchen,143.25,153,45,73,35,3,1,True,False,False,2024-06-25
+U0622,Beauty,193.81,129,35,82,64,6,0,True,False,False,2024-02-17
+U0623,Sports,28.07,120,79,82,50,5,2,False,False,True,2024-04-15
+U0624,Beauty,45.07,157,60,55,51,2,3,False,False,True,2024-05-10
+U0625,Beauty,168.6,155,71,100,65,3,4,True,False,False,2024-04-08
+U0626,Sports,122.14,195,57,73,37,3,0,False,False,True,2024-05-09
+U0627,Sports,146.25,112,81,111,68,1,1,False,True,False,2024-06-17
+U0628,Home & Kitchen,46.89,138,69,57,74,3,2,False,False,True,2024-03-16
+U0629,Fashion,157.26,117,71,105,62,6,0,True,False,False,2024-06-26
+U0630,Home & Kitchen,140.47,156,75,86,61,2,1,True,False,False,2024-03-17
+U0631,Electronics,192.95,191,71,83,52,2,1,True,False,False,2024-02-18
+U0632,Sports,89.32,158,58,79,33,5,4,True,False,False,2024-01-14
+U0633,Beauty,124.64,91,51,101,27,5,1,False,False,True,2024-05-30
+U0634,Sports,80.95,183,46,106,62,6,2,False,False,True,2024-04-29
+U0635,Fashion,107.57,150,53,67,52,7,2,False,False,True,2024-01-16
+U0636,Home & Kitchen,119.31,149,19,87,65,1,2,True,False,False,2024-05-27
+U0637,Sports,151.58,188,48,88,35,7,0,True,False,False,2024-04-10
+U0638,Beauty,56.9,165,68,41,73,3,4,False,False,True,2024-04-15
+U0639,Electronics,68.15,116,62,89,68,4,1,False,False,True,2024-04-19
+U0640,Home & Kitchen,68.55,220,85,40,62,3,2,False,True,False,2024-01-11
+U0641,Fashion,164.41,182,89,69,53,5,4,True,False,False,2024-01-29
+U0642,Fashion,117.14,172,42,94,68,2,2,False,False,True,2024-05-15
+U0643,Electronics,177.67,157,69,24,98,7,3,False,False,True,2024-03-07
+U0644,Home & Kitchen,29.06,152,68,43,64,2,4,False,False,True,2024-03-09
+U0645,Home & Kitchen,65.84,77,53,36,62,2,2,False,False,True,2024-05-19
+U0646,Home & Kitchen,50.75,155,39,16,66,4,3,False,True,False,2024-06-06
+U0647,Home & Kitchen,164.49,152,79,114,80,3,0,False,False,True,2024-01-18
+U0648,Sports,171.59,149,92,95,69,5,1,True,False,False,2024-01-28
+U0649,Beauty,107.06,221,46,107,64,4,4,False,False,True,2024-02-18
+U0650,Sports,68.23,287,76,20,33,7,3,False,False,True,2024-02-22
+U0651,Home & Kitchen,41.85,233,22,52,72,2,1,False,False,True,2024-05-27
+U0652,Electronics,48.65,139,23,90,44,2,1,False,False,True,2024-05-26
+U0653,Home & Kitchen,153.29,203,88,101,52,3,2,False,True,False,2024-04-13
+U0654,Beauty,40.81,162,57,56,68,2,2,False,False,True,2024-01-30
+U0655,Home & Kitchen,113.54,173,32,80,73,2,0,False,False,True,2024-04-20
+U0656,Sports,31.81,268,83,18,71,7,3,False,False,True,2024-05-06
+U0657,Electronics,168.84,241,67,67,70,6,0,False,False,True,2024-02-11
+U0658,Beauty,101.4,167,39,86,64,4,1,False,False,True,2024-02-15
+U0659,Sports,23.19,137,68,54,102,2,3,False,True,False,2024-05-06
+U0660,Beauty,85.12,261,65,66,45,5,1,False,False,True,2024-03-25
+U0661,Sports,35.19,225,80,33,56,2,0,False,False,True,2024-04-22
+U0662,Home & Kitchen,76.77,211,67,13,49,6,0,False,False,True,2024-02-25
+U0663,Beauty,157.24,191,74,97,49,4,4,False,False,True,2024-03-15
+U0664,Electronics,145.62,196,49,41,30,5,3,False,False,True,2024-03-29
+U0665,Fashion,103.83,172,28,146,41,7,0,True,False,False,2024-01-20
+U0666,Sports,184.87,131,69,130,74,5,4,False,False,True,2024-05-01
+U0667,Electronics,180.17,208,107,144,49,5,1,False,False,True,2024-03-26
+U0668,Beauty,35.87,240,49,49,32,7,3,False,False,True,2024-04-15
+U0669,Electronics,99.27,236,64,102,61,6,4,False,False,True,2024-04-02
+U0670,Beauty,189.32,174,51,82,75,2,3,True,False,False,2024-04-05
+U0671,Home & Kitchen,184.77,181,92,89,64,6,0,True,False,False,2024-03-02
+U0672,Fashion,151.42,232,49,56,59,1,3,False,False,True,2024-04-01
+U0673,Electronics,131.22,135,90,115,75,4,2,True,False,False,2024-03-18
+U0674,Fashion,127.15,199,60,71,59,7,1,False,False,True,2024-04-22
+U0675,Beauty,25.91,281,59,53,56,4,1,False,False,True,2024-04-22
+U0676,Electronics,67.74,192,62,70,50,4,2,False,True,False,2024-03-02
+U0677,Sports,188.13,208,83,102,75,2,3,False,False,True,2024-04-10
+U0678,Beauty,131.96,245,65,109,80,3,1,True,False,False,2024-06-28
+U0679,Beauty,89.05,246,48,50,72,1,0,True,False,False,2024-06-12
+U0680,Electronics,99.87,171,78,91,42,7,1,False,False,True,2024-01-24
+U0681,Fashion,21.79,185,61,60,72,1,3,False,True,False,2024-02-03
+U0682,Beauty,163.83,116,61,101,70,7,3,False,False,True,2024-03-15
+U0683,Beauty,104.91,183,64,96,66,5,4,False,True,False,2024-02-10
+U0684,Electronics,182.29,175,55,108,64,2,0,False,False,True,2024-02-26
+U0685,Electronics,194.12,178,24,92,47,4,2,False,True,False,2024-03-17
+U0686,Fashion,107.07,138,42,105,54,2,4,False,False,True,2024-01-04
+U0687,Beauty,84.11,201,96,57,32,6,3,False,True,False,2024-03-21
+U0688,Sports,34.02,198,64,30,39,1,2,False,False,True,2024-04-06
+U0689,Fashion,184.27,180,81,41,48,5,2,False,False,True,2024-04-30
+U0690,Beauty,101.71,144,29,100,69,6,3,True,False,False,2024-06-04
+U0691,Sports,158.44,175,78,106,61,1,0,True,False,False,2024-03-14
+U0692,Fashion,43.23,208,61,69,54,5,4,False,False,True,2024-05-13
+U0693,Home & Kitchen,141.11,262,67,50,87,6,4,True,False,False,2024-04-15
+U0694,Fashion,158.09,171,48,79,84,5,1,False,False,True,2024-06-17
+U0695,Electronics,135.09,207,54,70,62,6,2,True,False,False,2024-02-12
+U0696,Electronics,109.03,167,70,111,57,2,1,False,False,True,2024-03-11
+U0697,Home & Kitchen,55.64,98,32,97,36,7,1,False,False,True,2024-05-12
+U0698,Electronics,73.31,114,100,81,48,4,3,False,False,True,2024-01-22
+U0699,Electronics,91.02,153,77,111,65,4,4,True,False,False,2024-01-24
+U0700,Beauty,114.17,202,52,161,84,2,3,True,False,False,2024-01-29
+U0701,Electronics,117.83,207,38,96,80,5,1,False,False,True,2024-04-15
+U0702,Home & Kitchen,73.05,242,69,12,46,1,0,False,False,True,2024-03-13
+U0703,Electronics,68.09,148,45,49,28,2,3,False,False,True,2024-04-15
+U0704,Fashion,174.27,147,56,52,54,1,2,True,False,False,2024-02-06
+U0705,Electronics,179.99,235,67,90,54,4,1,False,False,True,2024-04-16
+U0706,Beauty,188.02,140,50,106,61,3,1,True,False,False,2024-06-24
+U0707,Fashion,50.8,187,40,48,76,5,0,False,False,True,2024-04-20
+U0708,Fashion,198.71,115,46,44,68,7,3,True,False,False,2024-01-25
+U0709,Fashion,51.6,151,58,90,83,2,0,False,True,False,2024-03-02
+U0710,Beauty,183.04,166,75,63,66,6,1,True,False,False,2024-04-10
+U0711,Sports,101.61,169,15,40,60,1,1,False,False,True,2024-05-03
+U0712,Fashion,175.14,100,88,69,54,5,0,True,False,False,2024-01-28
+U0713,Sports,193.09,154,54,72,60,2,2,True,False,False,2024-03-01
+U0714,Home & Kitchen,97.99,205,76,44,47,5,0,True,False,False,2024-01-20
+U0715,Electronics,165.36,152,60,108,60,4,1,False,False,True,2024-02-03
+U0716,Beauty,195.54,159,70,106,43,2,4,True,False,False,2024-01-15
+U0717,Electronics,112.07,164,39,63,65,1,1,False,False,True,2024-03-14
+U0718,Fashion,154.14,97,63,77,73,4,1,False,False,True,2024-04-20
+U0719,Beauty,187.67,184,62,54,72,2,0,False,False,True,2024-01-19
+U0720,Sports,166.62,151,47,65,77,1,3,True,False,False,2024-03-17
+U0721,Home & Kitchen,110.55,188,45,112,53,2,1,True,False,False,2024-06-04
+U0722,Fashion,25.36,226,62,103,56,5,1,False,False,True,2024-01-20
+U0723,Electronics,89.04,218,59,70,33,3,3,True,False,False,2024-05-15
+U0724,Home & Kitchen,135.81,207,47,88,77,5,2,True,False,False,2024-01-20
+U0725,Electronics,58.76,145,49,68,56,7,3,False,False,True,2024-02-17
+U0726,Fashion,28.72,192,31,38,61,4,0,False,False,True,2024-03-17
+U0727,Beauty,149.96,195,78,59,60,1,4,True,False,False,2024-03-17
+U0728,Electronics,77.11,179,91,73,51,5,3,False,False,True,2024-05-22
+U0729,Home & Kitchen,121.94,158,67,100,55,2,0,True,False,False,2024-02-12
+U0730,Beauty,100.42,204,17,119,75,1,2,False,False,True,2024-03-16
+U0731,Electronics,135.58,151,52,79,75,4,1,False,False,True,2024-02-15
+U0732,Beauty,123.87,219,67,69,52,4,0,True,False,False,2024-03-23
+U0733,Beauty,54.94,209,61,57,64,7,4,False,False,True,2024-03-29
+U0734,Electronics,164.87,219,52,75,76,4,1,False,False,True,2024-04-14
+U0735,Sports,102.01,215,71,108,42,5,2,True,False,False,2024-02-26
+U0736,Sports,89.69,220,50,97,49,1,1,True,False,False,2024-02-10
+U0737,Electronics,70.34,180,32,40,68,3,3,False,True,False,2024-02-07
+U0738,Beauty,153.2,212,51,70,84,4,3,True,False,False,2024-06-09
+U0739,Fashion,20.52,210,33,77,57,6,3,False,False,True,2024-03-03
+U0740,Home & Kitchen,139.45,160,86,65,66,4,0,False,False,True,2024-01-14
+U0741,Sports,56.93,222,59,69,60,6,1,False,False,True,2024-05-23
+U0742,Home & Kitchen,164.48,195,54,140,63,7,2,False,True,False,2024-03-12
+U0743,Beauty,109.56,166,52,65,30,2,4,False,True,False,2024-03-05
+U0744,Sports,30.49,173,60,35,37,2,3,False,False,True,2024-05-26
+U0745,Electronics,23.3,227,90,36,56,4,3,False,True,False,2024-03-05
+U0746,Fashion,42.88,224,25,60,55,5,3,False,True,False,2024-04-28
+U0747,Sports,130.41,172,57,84,74,2,2,False,False,True,2024-02-21
+U0748,Beauty,161.78,135,35,96,54,3,1,False,False,True,2024-06-09
+U0749,Beauty,32.68,142,36,47,62,6,1,False,False,True,2024-02-26
+U0750,Beauty,55.54,206,83,113,44,1,2,False,True,False,2024-01-15
+U0751,Electronics,155.69,168,30,123,68,7,4,True,False,False,2024-04-27
+U0752,Beauty,167.68,190,113,118,46,4,1,True,False,False,2024-06-14
+U0753,Fashion,93.97,237,78,85,61,4,1,False,False,True,2024-03-28
+U0754,Sports,182.89,159,81,76,76,5,3,True,False,False,2024-04-29
+U0755,Sports,102.1,114,40,86,30,2,0,False,False,True,2024-03-29
+U0756,Electronics,110.35,227,101,122,6,7,2,True,False,False,2024-02-10
+U0757,Electronics,60.42,111,54,69,80,6,0,False,False,True,2024-06-17
+U0758,Beauty,72.8,65,51,38,82,2,0,False,False,True,2024-01-23
+U0759,Electronics,68.1,132,60,79,90,4,2,False,False,True,2024-02-16
+U0760,Beauty,190.29,158,52,105,55,4,0,False,False,True,2024-02-15
+U0761,Sports,81.77,149,62,70,74,1,2,False,False,True,2024-04-27
+U0762,Beauty,176.38,149,97,92,44,6,2,True,False,False,2024-06-15
+U0763,Electronics,175.3,195,51,101,56,6,0,True,False,False,2024-06-12
+U0764,Fashion,196.78,153,81,81,78,7,4,True,False,False,2024-06-23
+U0765,Beauty,28.74,100,21,29,88,1,0,False,False,True,2024-02-07
+U0766,Beauty,29.08,232,62,51,69,6,0,False,False,True,2024-01-25
+U0767,Home & Kitchen,135.7,215,63,57,79,1,3,False,False,True,2024-04-19
+U0768,Sports,69.45,218,46,2,63,6,4,False,False,True,2024-04-27
+U0769,Sports,129.23,165,44,80,67,7,2,False,False,True,2024-01-27
+U0770,Fashion,153.71,132,74,94,46,3,4,False,False,True,2024-03-01
+U0771,Fashion,83.42,213,34,106,60,6,0,True,False,False,2024-03-15
+U0772,Home & Kitchen,68.2,114,9,57,62,1,2,False,False,True,2024-05-11
+U0773,Fashion,49.19,141,70,74,75,4,0,False,False,True,2024-06-20
+U0774,Electronics,117.31,177,83,86,24,3,1,False,False,True,2024-04-15
+U0775,Home & Kitchen,133.99,188,43,29,70,5,1,False,True,False,2024-03-01
+U0776,Sports,121.01,135,83,75,34,6,3,False,True,False,2024-04-16
+U0777,Beauty,166.27,135,81,64,65,3,3,False,False,True,2024-02-28
+U0778,Sports,140.53,121,97,49,54,2,2,False,False,True,2024-06-28
+U0779,Fashion,73.8,171,56,24,91,4,4,False,False,True,2024-04-25
+U0780,Fashion,104.45,148,54,117,41,3,4,False,False,True,2024-02-28
+U0781,Sports,24.15,173,64,31,46,2,1,False,True,False,2024-05-11
+U0782,Home & Kitchen,101.13,202,69,73,67,2,0,False,False,True,2024-05-01
+U0783,Sports,68.22,219,65,15,52,1,0,False,False,True,2024-05-02
+U0784,Fashion,86.29,124,29,101,75,5,4,False,False,True,2024-06-07
+U0785,Electronics,176.74,80,66,142,59,7,4,True,False,False,2024-05-10
+U0786,Electronics,37.12,181,58,55,53,2,0,False,False,True,2024-03-09
+U0787,Home & Kitchen,192.41,197,75,76,48,5,0,True,False,False,2024-04-22
+U0788,Fashion,58.31,200,99,54,44,4,1,False,False,True,2024-06-09
+U0789,Sports,187.48,227,68,65,48,3,1,False,True,False,2024-05-16
+U0790,Electronics,138.4,207,77,108,52,7,4,True,False,False,2024-05-26
+U0791,Beauty,170.47,174,36,76,59,2,4,True,False,False,2024-01-09
+U0792,Beauty,72.63,193,68,88,52,1,3,False,False,True,2024-03-29
+U0793,Home & Kitchen,65.47,201,77,46,69,1,4,False,False,True,2024-04-30
+U0794,Sports,53.95,309,77,65,71,7,0,False,False,True,2024-01-31
+U0795,Sports,110.05,175,52,60,62,6,3,False,True,False,2024-04-01
+U0796,Sports,148.59,189,69,65,84,1,2,True,False,False,2024-01-17
+U0797,Fashion,108.06,127,48,99,77,1,4,True,False,False,2024-03-20
+U0798,Sports,181.06,140,70,111,62,1,0,True,False,False,2024-05-14
+U0799,Sports,128.45,205,53,87,78,5,3,True,False,False,2024-05-24
+U0800,Fashion,186.73,154,65,68,79,1,0,False,False,True,2024-06-26
+U0801,Beauty,40.28,158,61,75,61,3,1,False,False,True,2024-05-30
+U0802,Electronics,120.26,174,51,107,48,1,0,False,True,False,2024-06-28
+U0803,Electronics,126.53,212,76,113,78,7,4,False,False,True,2024-03-09
+U0804,Fashion,110.06,126,42,124,75,5,4,False,False,True,2024-02-16
+U0805,Electronics,178.91,250,115,128,67,7,2,False,True,False,2024-03-07
+U0806,Beauty,115.38,165,107,94,55,6,0,False,False,True,2024-06-05
+U0807,Sports,33.02,166,70,66,62,3,4,False,False,True,2024-03-30
+U0808,Beauty,181.56,216,39,135,68,6,3,False,False,True,2024-04-04
+U0809,Electronics,171.34,176,53,82,36,5,2,True,False,False,2024-03-10
+U0810,Beauty,186.02,190,59,108,61,6,4,True,False,False,2024-02-09
+U0811,Sports,29.86,247,47,84,57,3,0,False,False,True,2024-03-30
+U0812,Fashion,81.48,187,80,134,61,4,4,False,False,True,2024-02-25
+U0813,Sports,152.47,166,22,60,65,1,3,False,False,True,2024-03-16
+U0814,Fashion,143.86,171,39,110,47,5,1,True,False,False,2024-03-10
+U0815,Beauty,120.71,207,62,126,62,7,4,False,False,True,2024-01-22
+U0816,Sports,64.81,133,35,50,60,2,3,False,False,True,2024-01-25
+U0817,Sports,134.92,139,39,116,55,3,2,False,False,True,2024-05-04
+U0818,Electronics,59.48,255,42,30,46,5,0,False,True,False,2024-03-17
+U0819,Electronics,77.3,181,26,38,69,3,3,False,False,True,2024-05-25
+U0820,Electronics,97.67,183,28,93,73,1,1,True,False,False,2024-06-15
+U0821,Home & Kitchen,148.75,225,63,39,42,4,1,True,False,False,2024-05-11
+U0822,Home & Kitchen,26.44,263,67,47,78,3,1,False,False,True,2024-01-13
+U0823,Home & Kitchen,32.1,232,57,78,65,7,4,False,False,True,2024-06-12
+U0824,Sports,41.31,128,74,51,78,2,4,False,True,False,2024-04-14
+U0825,Electronics,178.74,115,45,91,56,4,3,True,False,False,2024-04-23
+U0826,Home & Kitchen,82.25,271,97,60,83,6,1,False,True,False,2024-05-18
+U0827,Fashion,36.89,291,70,93,59,2,4,False,False,True,2024-04-21
+U0828,Home & Kitchen,122.82,158,75,95,53,6,0,False,False,True,2024-05-22
+U0829,Electronics,94.78,111,42,107,71,5,0,False,True,False,2024-04-01
+U0830,Sports,108.6,171,79,74,60,1,4,True,False,False,2024-01-26
+U0831,Beauty,41.83,171,41,83,73,4,2,False,False,True,2024-03-21
+U0832,Home & Kitchen,66.92,155,69,63,69,7,0,False,False,True,2024-01-19
+U0833,Fashion,111.76,107,81,34,53,1,0,False,False,True,2024-06-21
+U0834,Fashion,132.49,190,62,93,50,3,1,True,False,False,2024-04-04
+U0835,Sports,169.68,165,74,87,43,5,4,False,True,False,2024-06-02
+U0836,Fashion,188.45,172,57,63,33,5,4,True,False,False,2024-03-31
+U0837,Home & Kitchen,100.5,172,20,112,52,5,0,True,False,False,2024-06-06
+U0838,Fashion,61.12,142,37,41,51,4,0,False,False,True,2024-06-01
+U0839,Electronics,149.65,155,65,93,71,4,4,True,False,False,2024-01-02
+U0840,Sports,144.83,262,44,107,43,7,1,False,False,True,2024-01-21
+U0841,Home & Kitchen,57.12,148,35,21,93,2,4,False,False,True,2024-03-24
+U0842,Beauty,60.97,235,62,82,39,5,0,False,False,True,2024-01-21
+U0843,Electronics,37.81,207,51,53,59,2,1,False,False,True,2024-01-26
+U0844,Beauty,146.91,142,57,86,57,5,3,False,False,True,2024-01-01
+U0845,Sports,84.51,199,38,111,53,4,2,True,False,False,2024-01-21
+U0846,Sports,193.82,179,53,75,30,2,0,False,False,True,2024-01-26
+U0847,Electronics,32.45,131,41,92,66,2,4,False,False,True,2024-01-17
+U0848,Home & Kitchen,159.98,199,66,126,22,6,1,True,False,False,2024-03-20
+U0849,Sports,179.16,173,81,98,60,4,1,False,False,True,2024-05-04
+U0850,Sports,154.68,167,50,104,70,3,3,True,False,False,2024-06-04
+U0851,Home & Kitchen,128.79,179,31,111,71,3,1,False,False,True,2024-04-19
+U0852,Fashion,93.48,218,41,73,52,5,4,False,False,True,2024-05-18
+U0853,Fashion,197.29,178,57,82,52,2,0,False,True,False,2024-01-02
+U0854,Home & Kitchen,121.01,238,57,79,48,3,1,False,False,True,2024-05-04
+U0855,Electronics,146.64,128,89,102,56,1,2,True,False,False,2024-02-20
+U0856,Fashion,141.0,183,58,97,50,6,2,False,False,True,2024-04-19
+U0857,Electronics,160.99,154,7,52,39,3,2,True,False,False,2024-04-02
+U0858,Fashion,55.06,200,70,2,58,6,0,False,False,True,2024-01-08
+U0859,Home & Kitchen,55.65,163,74,13,61,4,1,False,False,True,2024-01-31
+U0860,Home & Kitchen,177.21,114,39,77,41,5,4,True,False,False,2024-06-08
+U0861,Sports,123.9,206,57,127,43,1,0,True,False,False,2024-02-03
+U0862,Beauty,177.49,148,87,97,50,5,1,False,False,True,2024-02-03
+U0863,Fashion,37.57,168,75,-1,71,6,2,False,True,False,2024-05-13
+U0864,Electronics,20.81,191,20,31,55,5,2,False,False,True,2024-03-09
+U0865,Fashion,38.32,227,34,41,85,3,4,False,False,True,2024-02-06
+U0866,Sports,126.36,222,54,121,67,7,2,True,False,False,2024-02-27
+U0867,Sports,182.27,178,58,131,82,4,1,False,False,True,2024-03-18
+U0868,Sports,109.06,139,68,60,66,7,2,True,False,False,2024-05-13
+U0869,Sports,125.8,172,83,102,60,5,4,False,True,False,2024-05-19
+U0870,Sports,169.43,182,62,138,16,5,3,True,False,False,2024-01-01
+U0871,Electronics,56.2,159,39,57,19,2,1,False,False,True,2024-05-20
+U0872,Home & Kitchen,174.85,151,56,103,29,5,3,False,False,True,2024-05-28
+U0873,Fashion,175.56,246,55,120,67,2,4,True,False,False,2024-01-04
+U0874,Electronics,189.37,60,38,104,67,7,1,False,False,True,2024-04-26
+U0875,Fashion,178.37,200,58,89,79,3,2,False,False,True,2024-02-10
+U0876,Beauty,115.55,168,64,83,36,6,0,False,False,True,2024-04-01
+U0877,Electronics,175.33,151,58,138,56,2,1,False,False,True,2024-02-11
+U0878,Fashion,69.92,130,60,18,42,7,3,False,False,True,2024-06-25
+U0879,Beauty,66.43,197,59,74,34,7,4,False,True,False,2024-05-13
+U0880,Sports,194.52,151,70,93,49,5,4,True,False,False,2024-06-18
+U0881,Home & Kitchen,173.0,163,79,96,63,2,3,True,False,False,2024-02-07
+U0882,Fashion,114.19,209,75,67,52,4,3,False,False,True,2024-04-05
+U0883,Fashion,183.42,235,52,112,43,1,4,True,False,False,2024-01-11
+U0884,Beauty,28.33,179,25,17,54,7,2,False,False,True,2024-03-02
+U0885,Electronics,154.52,182,46,104,36,6,0,True,False,False,2024-03-20
+U0886,Electronics,70.12,190,75,59,63,7,0,False,False,True,2024-02-27
+U0887,Fashion,88.76,175,65,110,50,7,2,False,False,True,2024-06-23
+U0888,Fashion,73.09,162,25,52,58,2,0,False,False,True,2024-02-16
+U0889,Sports,90.55,140,59,46,48,5,4,True,False,False,2024-05-01
+U0890,Sports,52.62,167,65,67,59,4,1,False,False,True,2024-03-08
+U0891,Sports,96.78,186,81,107,62,6,4,False,False,True,2024-01-17
+U0892,Electronics,127.31,170,69,103,43,5,3,False,False,True,2024-02-17
+U0893,Sports,94.51,111,57,64,53,5,1,False,False,True,2024-01-08
+U0894,Beauty,99.94,207,81,108,63,1,2,True,False,False,2024-06-17
+U0895,Fashion,123.85,167,53,111,78,3,3,False,True,False,2024-02-07
+U0896,Home & Kitchen,166.85,197,67,87,65,7,1,True,False,False,2024-01-15
+U0897,Sports,84.19,140,42,67,87,4,2,False,False,True,2024-02-12
+U0898,Home & Kitchen,117.57,111,52,50,37,2,2,True,False,False,2024-05-28
+U0899,Beauty,68.24,227,34,25,49,3,0,False,False,True,2024-04-09
+U0900,Home & Kitchen,59.87,102,12,58,67,7,2,False,False,True,2024-06-04
+U0901,Electronics,21.72,212,56,57,85,1,0,False,False,True,2024-04-27
+U0902,Fashion,92.49,179,57,107,68,6,2,False,False,True,2024-04-14
+U0903,Home & Kitchen,107.85,164,39,69,32,6,3,False,False,True,2024-06-02
+U0904,Beauty,37.59,228,60,51,56,4,1,False,False,True,2024-01-19
+U0905,Fashion,104.1,195,54,99,60,3,1,False,False,True,2024-05-22
+U0906,Electronics,179.68,128,29,121,26,5,0,False,False,True,2024-02-29
+U0907,Fashion,93.39,228,73,89,68,1,4,True,False,False,2024-05-11
+U0908,Sports,116.69,161,51,85,75,3,4,True,False,False,2024-01-08
+U0909,Sports,192.98,176,60,164,72,7,1,True,False,False,2024-01-19
+U0910,Electronics,147.79,133,62,99,42,4,2,True,False,False,2024-01-04
+U0911,Fashion,136.73,215,28,78,60,4,1,False,True,False,2024-03-26
+U0912,Home & Kitchen,129.04,183,69,153,45,6,0,False,False,True,2024-04-17
+U0913,Home & Kitchen,110.8,180,93,93,55,2,4,False,False,True,2024-04-15
+U0914,Beauty,172.38,197,54,103,74,6,3,False,False,True,2024-06-20
+U0915,Beauty,150.4,126,50,56,46,2,3,True,False,False,2024-03-12
+U0916,Home & Kitchen,70.7,68,39,45,45,3,1,False,False,True,2024-03-01
+U0917,Home & Kitchen,112.98,132,60,95,47,6,0,True,False,False,2024-03-18
+U0918,Sports,169.78,131,48,125,49,7,4,True,False,False,2024-06-06
+U0919,Sports,114.17,202,71,83,45,5,2,True,False,False,2024-02-23
+U0920,Beauty,26.67,253,66,30,55,6,3,False,False,True,2024-04-15
+U0921,Electronics,166.16,143,50,49,27,2,2,True,False,False,2024-02-22
+U0922,Electronics,40.45,190,58,108,62,4,1,False,False,True,2024-04-20
+U0923,Beauty,107.05,198,47,36,58,6,3,True,False,False,2024-01-14
+U0924,Electronics,158.21,162,33,79,74,5,3,False,False,True,2024-01-07
+U0925,Home & Kitchen,123.87,154,55,115,40,6,0,True,False,False,2024-02-22
+U0926,Sports,81.75,243,47,107,60,7,4,True,False,False,2024-04-26
+U0927,Beauty,163.69,155,83,103,33,2,3,True,False,False,2024-05-25
+U0928,Fashion,53.37,189,60,37,62,5,0,False,False,True,2024-01-09
+U0929,Fashion,185.65,184,59,136,39,6,2,True,False,False,2024-01-26
+U0930,Home & Kitchen,174.98,151,94,138,72,3,4,True,False,False,2024-03-16
+U0931,Sports,140.87,134,30,100,39,1,0,True,False,False,2024-03-19
+U0932,Home & Kitchen,165.88,224,78,63,76,4,1,True,False,False,2024-04-04
+U0933,Beauty,172.78,211,27,73,60,4,0,False,False,True,2024-05-09
+U0934,Sports,184.27,208,75,130,80,1,1,False,False,True,2024-02-19
+U0935,Beauty,151.81,197,66,146,19,3,3,False,False,True,2024-03-29
+U0936,Sports,26.88,225,67,57,43,6,0,False,False,True,2024-01-23
+U0937,Beauty,84.24,172,41,76,64,2,3,True,False,False,2024-02-09
+U0938,Home & Kitchen,31.32,138,88,41,49,5,2,False,False,True,2024-03-26
+U0939,Beauty,168.57,181,65,72,36,2,4,True,False,False,2024-03-08
+U0940,Sports,24.79,122,66,78,50,3,0,False,False,True,2024-04-16
+U0941,Home & Kitchen,22.1,258,73,88,68,3,0,False,False,True,2024-03-08
+U0942,Beauty,127.37,164,55,130,28,6,4,True,False,False,2024-05-14
+U0943,Beauty,87.05,214,44,83,82,7,2,False,False,True,2024-06-20
+U0944,Fashion,143.88,60,78,124,76,7,3,False,False,True,2024-03-25
+U0945,Home & Kitchen,162.34,220,19,110,43,1,0,False,False,True,2024-01-20
+U0946,Home & Kitchen,49.09,192,50,48,71,1,4,False,False,True,2024-06-03
+U0947,Sports,158.69,236,93,115,42,4,3,False,True,False,2024-02-11
+U0948,Fashion,177.06,235,60,67,55,4,1,True,False,False,2024-06-02
+U0949,Home & Kitchen,85.5,173,84,75,64,2,0,False,False,True,2024-06-06
+U0950,Sports,76.93,160,59,83,30,2,1,False,False,True,2024-02-17
+U0951,Fashion,118.48,177,56,104,61,6,2,False,False,True,2024-02-08
+U0952,Fashion,189.96,203,75,70,68,4,2,False,False,True,2024-01-09
+U0953,Fashion,174.38,184,25,97,48,4,0,False,False,True,2024-04-30
+U0954,Sports,146.99,211,73,80,83,6,4,False,False,True,2024-04-05
+U0955,Beauty,27.45,164,58,55,47,5,0,False,False,True,2024-04-25
+U0956,Electronics,72.01,227,22,34,75,6,1,False,False,True,2024-05-31
+U0957,Sports,46.05,157,72,55,61,7,2,False,False,True,2024-04-21
+U0958,Sports,78.66,277,48,102,53,1,4,False,False,True,2024-01-11
+U0959,Beauty,94.84,242,75,93,85,6,3,True,False,False,2024-04-06
+U0960,Fashion,163.26,238,57,103,57,2,1,False,False,True,2024-01-21
+U0961,Electronics,152.11,109,38,49,35,4,1,False,False,True,2024-02-11
+U0962,Fashion,167.3,124,80,61,69,4,4,True,False,False,2024-06-10
+U0963,Fashion,183.62,230,72,100,58,3,0,False,False,True,2024-04-18
+U0964,Electronics,71.41,207,51,28,50,3,4,False,False,True,2024-06-24
+U0965,Electronics,28.6,161,51,63,45,3,4,False,False,True,2024-03-09
+U0966,Fashion,75.95,280,32,48,78,4,3,False,False,True,2024-06-24
+U0967,Home & Kitchen,142.14,205,62,142,41,5,1,False,False,True,2024-03-07
+U0968,Fashion,143.65,195,87,86,50,6,2,True,False,False,2024-03-23
+U0969,Electronics,64.45,202,84,-8,70,4,2,False,False,True,2024-05-26
+U0970,Electronics,110.26,70,82,76,54,4,3,True,False,False,2024-05-30
+U0971,Home & Kitchen,101.74,149,87,139,59,5,2,True,False,False,2024-02-16
+U0972,Fashion,146.71,214,59,16,50,1,2,True,False,False,2024-02-29
+U0973,Sports,134.04,147,38,72,76,3,2,True,False,False,2024-04-13
+U0974,Home & Kitchen,43.35,198,0,75,81,3,2,False,False,True,2024-06-24
+U0975,Beauty,70.42,161,44,55,30,7,4,False,False,True,2024-02-25
+U0976,Fashion,80.51,194,23,105,58,2,0,False,True,False,2024-02-05
+U0977,Home & Kitchen,135.86,152,106,120,67,1,4,False,False,True,2024-03-19
+U0978,Beauty,140.33,177,60,68,61,1,4,True,False,False,2024-01-27
+U0979,Fashion,81.32,178,91,83,74,5,2,True,False,False,2024-01-01
+U0980,Sports,86.21,143,62,77,77,2,2,False,False,True,2024-03-26
+U0981,Sports,109.8,179,65,81,65,7,0,False,False,True,2024-02-12
+U0982,Sports,115.42,166,40,69,68,3,3,False,False,True,2024-02-25
+U0983,Electronics,117.47,198,72,104,65,3,1,False,False,True,2024-04-13
+U0984,Electronics,177.76,201,69,95,56,3,0,False,False,True,2024-02-07
+U0985,Sports,147.67,201,70,105,39,7,1,True,False,False,2024-04-20
+U0986,Beauty,34.37,178,90,98,72,5,3,False,False,True,2024-03-03
+U0987,Fashion,22.14,206,25,65,26,3,4,False,False,True,2024-05-17
+U0988,Beauty,81.04,185,45,77,64,6,2,False,False,True,2024-04-22
+U0989,Fashion,43.23,83,72,59,54,7,1,False,True,False,2024-06-25
+U0990,Sports,93.29,188,28,90,38,1,3,True,False,False,2024-04-22
+U0991,Electronics,30.68,205,53,81,69,6,4,False,True,False,2024-03-11
+U0992,Home & Kitchen,186.38,268,86,104,58,4,1,False,False,True,2024-01-20
+U0993,Beauty,169.16,161,69,63,75,5,4,True,False,False,2024-03-24
+U0994,Fashion,61.37,155,33,34,59,2,1,False,False,True,2024-01-14
+U0995,Electronics,77.37,264,42,41,54,4,1,False,False,True,2024-06-01
+U0996,Fashion,168.53,188,48,40,31,6,2,False,False,True,2024-02-14
+U0997,Home & Kitchen,183.67,90,63,137,54,6,2,False,False,True,2024-05-12
+U0998,Sports,196.19,165,72,110,37,7,0,False,False,True,2024-01-16
+U0999,Electronics,110.59,124,78,69,67,1,1,False,False,True,2024-04-16
