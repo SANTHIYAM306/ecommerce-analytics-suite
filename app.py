@@ -125,8 +125,8 @@ st.divider()
 st.header("🤖 The Intelligence Layer (Gemini Cloud)")
 
 # API Configuration
-genai.configure(api_key="AIzaSyA3I7JMb8yvBqyjmSixQyY9xjZX2LDvbdE")
 
+genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
 user_query = st.chat_input("Ask a business question (e.g., 'What are the Midwest risks?')")
 
 if user_query:
